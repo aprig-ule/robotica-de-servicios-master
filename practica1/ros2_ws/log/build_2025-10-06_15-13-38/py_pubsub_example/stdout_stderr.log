@@ -1,0 +1,56 @@
+-- Found ament_cmake: 2.5.4 (/opt/ros/jazzy/share/ament_cmake/cmake)
+-- Found Python3: /home/aprig/.pyenv/shims/python3 (found version "3.12.3") found components: Interpreter 
+-- Found rclpy: 7.1.5 (/opt/ros/jazzy/share/rclpy/cmake)
+-- Found std_msgs: 5.3.6 (/opt/ros/jazzy/share/std_msgs/cmake)
+-- Found rosidl_generator_c: 4.6.6 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+-- Found rosidl_generator_cpp: 4.6.6 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+-- Configuring done (2.8s)
+-- Generating done (0.0s)
+-- Build files have been written to: /home/aprig/Proyectos_Máster/robotica-de-servicios-master/practica1/ros2_ws/build/py_pubsub_example
+Built target ament_cmake_python_copy_py_pubsub_example
+running egg_info
+creating py_pubsub_example.egg-info
+writing py_pubsub_example.egg-info/PKG-INFO
+writing dependency_links to py_pubsub_example.egg-info/dependency_links.txt
+writing top-level names to py_pubsub_example.egg-info/top_level.txt
+writing manifest file 'py_pubsub_example.egg-info/SOURCES.txt'
+reading manifest file 'py_pubsub_example.egg-info/SOURCES.txt'
+writing manifest file 'py_pubsub_example.egg-info/SOURCES.txt'
+Built target ament_cmake_python_build_py_pubsub_example_egg
+-- Install configuration: ""
+-- Installing: /home/aprig/Proyectos_Máster/robotica-de-servicios-master/practica1/ros2_ws/install/py_pubsub_example/share/py_pubsub_example/environment/pythonpath.sh
+-- Installing: /home/aprig/Proyectos_Máster/robotica-de-servicios-master/practica1/ros2_ws/install/py_pubsub_example/share/py_pubsub_example/environment/pythonpath.dsv
+-- Installing: /home/aprig/Proyectos_Máster/robotica-de-servicios-master/practica1/ros2_ws/install/py_pubsub_example/lib/python3.12/site-packages/py_pubsub_example-0.0.0-py3.12.egg-info
+-- Installing: /home/aprig/Proyectos_Máster/robotica-de-servicios-master/practica1/ros2_ws/install/py_pubsub_example/lib/python3.12/site-packages/py_pubsub_example-0.0.0-py3.12.egg-info/dependency_links.txt
+-- Installing: /home/aprig/Proyectos_Máster/robotica-de-servicios-master/practica1/ros2_ws/install/py_pubsub_example/lib/python3.12/site-packages/py_pubsub_example-0.0.0-py3.12.egg-info/PKG-INFO
+-- Installing: /home/aprig/Proyectos_Máster/robotica-de-servicios-master/practica1/ros2_ws/install/py_pubsub_example/lib/python3.12/site-packages/py_pubsub_example-0.0.0-py3.12.egg-info/top_level.txt
+-- Installing: /home/aprig/Proyectos_Máster/robotica-de-servicios-master/practica1/ros2_ws/install/py_pubsub_example/lib/python3.12/site-packages/py_pubsub_example-0.0.0-py3.12.egg-info/SOURCES.txt
+-- Installing: /home/aprig/Proyectos_Máster/robotica-de-servicios-master/practica1/ros2_ws/install/py_pubsub_example/lib/python3.12/site-packages/py_pubsub_example
+-- Installing: /home/aprig/Proyectos_Máster/robotica-de-servicios-master/practica1/ros2_ws/install/py_pubsub_example/lib/python3.12/site-packages/py_pubsub_example/subscriber_member_function.py
+-- Installing: /home/aprig/Proyectos_Máster/robotica-de-servicios-master/practica1/ros2_ws/install/py_pubsub_example/lib/python3.12/site-packages/py_pubsub_example/__init__.py
+-- Installing: /home/aprig/Proyectos_Máster/robotica-de-servicios-master/practica1/ros2_ws/install/py_pubsub_example/lib/python3.12/site-packages/py_pubsub_example/publisher_member_function.py
+Listing '/home/aprig/Proyectos_Máster/robotica-de-servicios-master/practica1/ros2_ws/install/py_pubsub_example/lib/python3.12/site-packages/py_pubsub_example'...
+Compiling '/home/aprig/Proyectos_Máster/robotica-de-servicios-master/practica1/ros2_ws/install/py_pubsub_example/lib/python3.12/site-packages/py_pubsub_example/__init__.py'...
+Compiling '/home/aprig/Proyectos_Máster/robotica-de-servicios-master/practica1/ros2_ws/install/py_pubsub_example/lib/python3.12/site-packages/py_pubsub_example/publisher_member_function.py'...
+Compiling '/home/aprig/Proyectos_Máster/robotica-de-servicios-master/practica1/ros2_ws/install/py_pubsub_example/lib/python3.12/site-packages/py_pubsub_example/subscriber_member_function.py'...
+-- Installing: /home/aprig/Proyectos_Máster/robotica-de-servicios-master/practica1/ros2_ws/install/py_pubsub_example/lib/python3.10/site-packages/py_pubsub_example
+-- Installing: /home/aprig/Proyectos_Máster/robotica-de-servicios-master/practica1/ros2_ws/install/py_pubsub_example/lib/python3.10/site-packages/py_pubsub_example/subscriber_member_function.py
+-- Installing: /home/aprig/Proyectos_Máster/robotica-de-servicios-master/practica1/ros2_ws/install/py_pubsub_example/lib/python3.10/site-packages/py_pubsub_example/__init__.py
+-- Installing: /home/aprig/Proyectos_Máster/robotica-de-servicios-master/practica1/ros2_ws/install/py_pubsub_example/lib/python3.10/site-packages/py_pubsub_example/publisher_member_function.py
+-- Installing: /home/aprig/Proyectos_Máster/robotica-de-servicios-master/practica1/ros2_ws/install/py_pubsub_example/share/ament_index/resource_index/package_run_dependencies/py_pubsub_example
+-- Installing: /home/aprig/Proyectos_Máster/robotica-de-servicios-master/practica1/ros2_ws/install/py_pubsub_example/share/ament_index/resource_index/parent_prefix_path/py_pubsub_example
+-- Installing: /home/aprig/Proyectos_Máster/robotica-de-servicios-master/practica1/ros2_ws/install/py_pubsub_example/share/py_pubsub_example/environment/ament_prefix_path.sh
+-- Installing: /home/aprig/Proyectos_Máster/robotica-de-servicios-master/practica1/ros2_ws/install/py_pubsub_example/share/py_pubsub_example/environment/ament_prefix_path.dsv
+-- Installing: /home/aprig/Proyectos_Máster/robotica-de-servicios-master/practica1/ros2_ws/install/py_pubsub_example/share/py_pubsub_example/environment/path.sh
+-- Installing: /home/aprig/Proyectos_Máster/robotica-de-servicios-master/practica1/ros2_ws/install/py_pubsub_example/share/py_pubsub_example/environment/path.dsv
+-- Installing: /home/aprig/Proyectos_Máster/robotica-de-servicios-master/practica1/ros2_ws/install/py_pubsub_example/share/py_pubsub_example/local_setup.bash
+-- Installing: /home/aprig/Proyectos_Máster/robotica-de-servicios-master/practica1/ros2_ws/install/py_pubsub_example/share/py_pubsub_example/local_setup.sh
+-- Installing: /home/aprig/Proyectos_Máster/robotica-de-servicios-master/practica1/ros2_ws/install/py_pubsub_example/share/py_pubsub_example/local_setup.zsh
+-- Installing: /home/aprig/Proyectos_Máster/robotica-de-servicios-master/practica1/ros2_ws/install/py_pubsub_example/share/py_pubsub_example/local_setup.dsv
+-- Installing: /home/aprig/Proyectos_Máster/robotica-de-servicios-master/practica1/ros2_ws/install/py_pubsub_example/share/py_pubsub_example/package.dsv
+-- Installing: /home/aprig/Proyectos_Máster/robotica-de-servicios-master/practica1/ros2_ws/install/py_pubsub_example/share/ament_index/resource_index/packages/py_pubsub_example
+-- Installing: /home/aprig/Proyectos_Máster/robotica-de-servicios-master/practica1/ros2_ws/install/py_pubsub_example/share/py_pubsub_example/cmake/py_pubsub_exampleConfig.cmake
+-- Installing: /home/aprig/Proyectos_Máster/robotica-de-servicios-master/practica1/ros2_ws/install/py_pubsub_example/share/py_pubsub_example/cmake/py_pubsub_exampleConfig-version.cmake
+-- Installing: /home/aprig/Proyectos_Máster/robotica-de-servicios-master/practica1/ros2_ws/install/py_pubsub_example/share/py_pubsub_example/package.xml

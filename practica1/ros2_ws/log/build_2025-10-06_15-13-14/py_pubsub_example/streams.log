@@ -1,0 +1,32 @@
+[0.008s] Invoking command in '/home/aprig/Proyectos_Máster/robotica-de-servicios-master/practica1/ros2_ws/build/py_pubsub_example': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/aprig/Proyectos_Máster/robotica-de-servicios-master/practica1/ros2_ws/src/py_pubsub_example -DCATKIN_INSTALL_INTO_PREFIX_ROOT=0 -DCMAKE_INSTALL_PREFIX=/home/aprig/Proyectos_Máster/robotica-de-servicios-master/practica1/ros2_ws/install/py_pubsub_example
+[1.599s] -- The C compiler identification is GNU 13.3.0
+[2.352s] -- The CXX compiler identification is GNU 13.3.0
+[2.432s] -- Detecting C compiler ABI info
+[2.845s] -- Detecting C compiler ABI info - done
+[2.857s] -- Check for working C compiler: /usr/bin/cc - skipped
+[2.857s] -- Detecting C compile features
+[2.858s] -- Detecting C compile features - done
+[2.873s] -- Detecting CXX compiler ABI info
+[3.012s] -- Detecting CXX compiler ABI info - done
+[3.031s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[3.031s] -- Detecting CXX compile features
+[3.032s] -- Detecting CXX compile features - done
+[3.214s] [31mCMake Error at CMakeLists.txt:3 (find_package):
+[3.214s]   By not providing "Findament_cmake.cmake" in CMAKE_MODULE_PATH this project
+[3.214s]   has asked CMake to find a package configuration file provided by
+[3.214s]   "ament_cmake", but CMake did not find one.
+[3.214s] 
+[3.214s]   Could not find a package configuration file provided by "ament_cmake" with
+[3.214s]   any of the following names:
+[3.214s] 
+[3.214s]     ament_cmakeConfig.cmake
+[3.214s]     ament_cmake-config.cmake
+[3.215s] 
+[3.215s]   Add the installation prefix of "ament_cmake" to CMAKE_PREFIX_PATH or set
+[3.215s]   "ament_cmake_DIR" to a directory containing one of the above files.  If
+[3.215s]   "ament_cmake" provides a separate development package or SDK, be sure it
+[3.215s]   has been installed.
+[3.215s] 
+[3.215s] [0m
+[3.215s] -- Configuring incomplete, errors occurred!
+[3.219s] Invoked command in '/home/aprig/Proyectos_Máster/robotica-de-servicios-master/practica1/ros2_ws/build/py_pubsub_example' returned '1': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/aprig/Proyectos_Máster/robotica-de-servicios-master/practica1/ros2_ws/src/py_pubsub_example -DCATKIN_INSTALL_INTO_PREFIX_ROOT=0 -DCMAKE_INSTALL_PREFIX=/home/aprig/Proyectos_Máster/robotica-de-servicios-master/practica1/ros2_ws/install/py_pubsub_example

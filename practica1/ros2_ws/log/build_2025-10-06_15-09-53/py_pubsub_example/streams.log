@@ -1,0 +1,10 @@
+[0.028s] Invoking command in '/home/aprig/Proyectos_Máster/robotica-de-servicios-master/practica1/ros2_ws/build/py_pubsub_example': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/aprig/Proyectos_Máster/robotica-de-servicios-master/practica1/ros2_ws/src/py_pubsub_example -DCATKIN_INSTALL_INTO_PREFIX_ROOT=0 -DCMAKE_INSTALL_PREFIX=/home/aprig/Proyectos_Máster/robotica-de-servicios-master/practica1/ros2_ws/install/py_pubsub_example
+[0.877s] [33mCMake Warning:
+[0.878s]   Ignoring extra path from command line:
+[0.878s] 
+[0.879s]    "/home/aprig/Proyectos_Máster/robotica-de-servicios-master/practica1/ros2_ws/src/py_pubsub_example"
+[0.879s] 
+[0.880s] [0m
+[0.880s] [0mCMake Error: The source directory "/home/aprig/Proyectos_Máster/robotica-de-servicios-master/practica1/ros2_ws/src/py_pubsub_example" does not appear to contain CMakeLists.txt.
+[0.881s] Specify --help for usage, or press the help button on the CMake GUI.[0m
+[0.939s] Invoked command in '/home/aprig/Proyectos_Máster/robotica-de-servicios-master/practica1/ros2_ws/build/py_pubsub_example' returned '1': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/aprig/Proyectos_Máster/robotica-de-servicios-master/practica1/ros2_ws/src/py_pubsub_example -DCATKIN_INSTALL_INTO_PREFIX_ROOT=0 -DCMAKE_INSTALL_PREFIX=/home/aprig/Proyectos_Máster/robotica-de-servicios-master/practica1/ros2_ws/install/py_pubsub_example
