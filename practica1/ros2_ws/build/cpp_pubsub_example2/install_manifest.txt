@@ -1,0 +1,17 @@
+/home/aprig/Proyectos_Máster/robotica-de-servicios-master/practica1/ros2_ws/install/cpp_pubsub_example2/lib/cpp_pubsub_example2/talker
+/home/aprig/Proyectos_Máster/robotica-de-servicios-master/practica1/ros2_ws/install/cpp_pubsub_example2/lib/cpp_pubsub_example2/listener
+/home/aprig/Proyectos_Máster/robotica-de-servicios-master/practica1/ros2_ws/install/cpp_pubsub_example2/share/ament_index/resource_index/package_run_dependencies/cpp_pubsub_example2
+/home/aprig/Proyectos_Máster/robotica-de-servicios-master/practica1/ros2_ws/install/cpp_pubsub_example2/share/ament_index/resource_index/parent_prefix_path/cpp_pubsub_example2
+/home/aprig/Proyectos_Máster/robotica-de-servicios-master/practica1/ros2_ws/install/cpp_pubsub_example2/share/cpp_pubsub_example2/environment/ament_prefix_path.sh
+/home/aprig/Proyectos_Máster/robotica-de-servicios-master/practica1/ros2_ws/install/cpp_pubsub_example2/share/cpp_pubsub_example2/environment/ament_prefix_path.dsv
+/home/aprig/Proyectos_Máster/robotica-de-servicios-master/practica1/ros2_ws/install/cpp_pubsub_example2/share/cpp_pubsub_example2/environment/path.sh
+/home/aprig/Proyectos_Máster/robotica-de-servicios-master/practica1/ros2_ws/install/cpp_pubsub_example2/share/cpp_pubsub_example2/environment/path.dsv
+/home/aprig/Proyectos_Máster/robotica-de-servicios-master/practica1/ros2_ws/install/cpp_pubsub_example2/share/cpp_pubsub_example2/local_setup.bash
+/home/aprig/Proyectos_Máster/robotica-de-servicios-master/practica1/ros2_ws/install/cpp_pubsub_example2/share/cpp_pubsub_example2/local_setup.sh
+/home/aprig/Proyectos_Máster/robotica-de-servicios-master/practica1/ros2_ws/install/cpp_pubsub_example2/share/cpp_pubsub_example2/local_setup.zsh
+/home/aprig/Proyectos_Máster/robotica-de-servicios-master/practica1/ros2_ws/install/cpp_pubsub_example2/share/cpp_pubsub_example2/local_setup.dsv
+/home/aprig/Proyectos_Máster/robotica-de-servicios-master/practica1/ros2_ws/install/cpp_pubsub_example2/share/cpp_pubsub_example2/package.dsv
+/home/aprig/Proyectos_Máster/robotica-de-servicios-master/practica1/ros2_ws/install/cpp_pubsub_example2/share/ament_index/resource_index/packages/cpp_pubsub_example2
+/home/aprig/Proyectos_Máster/robotica-de-servicios-master/practica1/ros2_ws/install/cpp_pubsub_example2/share/cpp_pubsub_example2/cmake/cpp_pubsub_example2Config.cmake
+/home/aprig/Proyectos_Máster/robotica-de-servicios-master/practica1/ros2_ws/install/cpp_pubsub_example2/share/cpp_pubsub_example2/cmake/cpp_pubsub_example2Config-version.cmake
+/home/aprig/Proyectos_Máster/robotica-de-servicios-master/practica1/ros2_ws/install/cpp_pubsub_example2/share/cpp_pubsub_example2/package.xml
