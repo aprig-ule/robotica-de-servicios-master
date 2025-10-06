@@ -1,0 +1,127 @@
+[0.000000] (-) TimerEvent: {}
+[0.000206] (py_pubsub_example) JobQueued: {'identifier': 'py_pubsub_example', 'dependencies': OrderedDict()}
+[0.000243] (py_pubsub_example) JobStarted: {'identifier': 'py_pubsub_example'}
+[0.099342] (-) TimerEvent: {}
+[0.199570] (-) TimerEvent: {}
+[0.299902] (-) TimerEvent: {}
+[0.400111] (-) TimerEvent: {}
+[0.500354] (-) TimerEvent: {}
+[0.600634] (-) TimerEvent: {}
+[0.701031] (-) TimerEvent: {}
+[0.802347] (-) TimerEvent: {}
+[0.903250] (-) TimerEvent: {}
+[1.003967] (-) TimerEvent: {}
+[1.104721] (-) TimerEvent: {}
+[1.205334] (-) TimerEvent: {}
+[1.305929] (-) TimerEvent: {}
+[1.406468] (-) TimerEvent: {}
+[1.506885] (-) TimerEvent: {}
+[1.607448] (-) TimerEvent: {}
+[1.708461] (-) TimerEvent: {}
+[1.808999] (-) TimerEvent: {}
+[1.909363] (-) TimerEvent: {}
+[2.009946] (-) TimerEvent: {}
+[2.110543] (-) TimerEvent: {}
+[2.211165] (-) TimerEvent: {}
+[2.311759] (-) TimerEvent: {}
+[2.412307] (-) TimerEvent: {}
+[2.512869] (-) TimerEvent: {}
+[2.613454] (-) TimerEvent: {}
+[2.714024] (-) TimerEvent: {}
+[2.814787] (-) TimerEvent: {}
+[2.915355] (-) TimerEvent: {}
+[3.015989] (-) TimerEvent: {}
+[3.116598] (-) TimerEvent: {}
+[3.217223] (-) TimerEvent: {}
+[3.317802] (-) TimerEvent: {}
+[3.418346] (-) TimerEvent: {}
+[3.518966] (-) TimerEvent: {}
+[3.619586] (-) TimerEvent: {}
+[3.720245] (-) TimerEvent: {}
+[3.820800] (-) TimerEvent: {}
+[3.921520] (-) TimerEvent: {}
+[4.022245] (-) TimerEvent: {}
+[4.122898] (-) TimerEvent: {}
+[4.223579] (-) TimerEvent: {}
+[4.324239] (-) TimerEvent: {}
+[4.425006] (-) TimerEvent: {}
+[4.525538] (-) TimerEvent: {}
+[4.625899] (-) TimerEvent: {}
+[4.726439] (-) TimerEvent: {}
+[4.826947] (-) TimerEvent: {}
+[4.927640] (-) TimerEvent: {}
+[5.028294] (-) TimerEvent: {}
+[5.128982] (-) TimerEvent: {}
+[5.229563] (-) TimerEvent: {}
+[5.330105] (-) TimerEvent: {}
+[5.431013] (-) TimerEvent: {}
+[5.531738] (-) TimerEvent: {}
+[5.632390] (-) TimerEvent: {}
+[5.733444] (-) TimerEvent: {}
+[5.834942] (-) TimerEvent: {}
+[5.935714] (-) TimerEvent: {}
+[6.036783] (-) TimerEvent: {}
+[6.138097] (-) TimerEvent: {}
+[6.238622] (-) TimerEvent: {}
+[6.339132] (-) TimerEvent: {}
+[6.440306] (-) TimerEvent: {}
+[6.540778] (-) TimerEvent: {}
+[6.641220] (-) TimerEvent: {}
+[6.741896] (-) TimerEvent: {}
+[6.842913] (-) TimerEvent: {}
+[6.944279] (-) TimerEvent: {}
+[7.044774] (-) TimerEvent: {}
+[7.145302] (-) TimerEvent: {}
+[7.246408] (-) TimerEvent: {}
+[7.347355] (-) TimerEvent: {}
+[7.447976] (-) TimerEvent: {}
+[7.548165] (-) TimerEvent: {}
+[7.648431] (-) TimerEvent: {}
+[7.749010] (-) TimerEvent: {}
+[7.849670] (-) TimerEvent: {}
+[7.950151] (-) TimerEvent: {}
+[7.953718] (py_pubsub_example) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'egg_info', '--egg-base', '../../build/py_pubsub_example', 'build', '--build-base', '/home/aprig/Proyectos_Máster/robotica-de-servicios-master/practica1/ros2_ws/build/py_pubsub_example/build', 'install', '--record', '/home/aprig/Proyectos_Máster/robotica-de-servicios-master/practica1/ros2_ws/build/py_pubsub_example/install.log', '--single-version-externally-managed', 'install_data'], 'cwd': '/home/aprig/Proyectos_Máster/robotica-de-servicios-master/practica1/ros2_ws/src/py_pubsub_example', 'env': {'GJS_DEBUG_TOPICS': 'JS ERROR;JS LOG', 'LESSOPEN': '| /usr/bin/lesspipe %s', 'USER': 'aprig', 'ROS_PACKAGE_PATH': '/home/aprig/Proyectos_Máster/robotica-de-servicios-master/practica1/ros2_ws/install/cpp_pubsub_example/share:/home/aprig/Proyectos_Máster/robotica-de-servicios-master/practica1/ros2_ws/install/py_pubsub_example/share', 'XDG_SESSION_TYPE': 'x11', 'GIT_ASKPASS': '/usr/share/code/resources/app/extensions/git/dist/askpass.sh', 'CLUTTER_DISABLE_MIPMAPPED_TEXT': '1', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/aprig', 'CHROME_DESKTOP': 'code.desktop', 'OLDPWD': '/home/aprig/Proyectos_Máster/robotica-de-servicios-master/practica1/ros2_ws/src', 'TERM_PROGRAM_VERSION': '1.104.2', 'DESKTOP_SESSION': 'ubuntu', 'PYENV_SHELL': 'bash', 'GIO_LAUNCHED_DESKTOP_FILE': '/usr/share/applications/code.desktop', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'VSCODE_GIT_ASKPASS_MAIN': '/usr/share/code/resources/app/extensions/git/dist/askpass-main.js', 'VSCODE_GIT_ASKPASS_NODE': '/usr/share/code/code', 'MANAGERPID': '1608', 'SYSTEMD_EXEC_PID': '2719', 'VSCODE_PYTHON_AUTOACTIVATE_GUARD': '1', 'GSM_SKIP_SSH_AGENT_WORKAROUND': 'true', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'GIO_LAUNCHED_DESKTOP_FILE_PID': '6278', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'COLCON_PREFIX_PATH': '/home/aprig/Proyectos_Máster/robotica-de-servicios-master/practica1/ros2_ws/install', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'aprig', 'JOURNAL_STREAM': '9:16117', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'PKG_CONFIG_PATH': '/home/aprig/Proyectos_Máster/robotica-de-servicios-master/practica1/ros2_ws/install/cpp_pubsub_example/lib/x86_64-linux-gnu/pkgconfig:/home/aprig/Proyectos_Máster/robotica-de-servicios-master/practica1/ros2_ws/install/cpp_pubsub_example/lib/pkgconfig:/home/aprig/Proyectos_Máster/robotica-de-servicios-master/practica1/ros2_ws/install/py_pubsub_example/lib/x86_64-linux-gnu/pkgconfig:/home/aprig/Proyectos_Máster/robotica-de-servicios-master/practica1/ros2_ws/install/py_pubsub_example/lib/pkgconfig', 'MEMORY_PRESSURE_WATCH': '/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/session.slice/org.gnome.Shell@x11.service/memory.pressure', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'aprig', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'WINDOWPATH': '2', 'PATH': '/opt/ros/jazzy/bin:/home/aprig/.pyenv/shims:/home/aprig/.pyenv/bin:/home/aprig/.pyenv/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/home/aprig/.config/Code/User/globalStorage/github.copilot-chat/debugCommand', 'SESSION_MANAGER': 'local/aprig:@/tmp/.ICE-unix/2686,unix/aprig:/tmp/.ICE-unix/2686', 'INVOCATION_ID': 'a46a310371ea474fb94db5fac430cca7', 'XDG_MENU_PREFIX': 'gnome-', 'XDG_RUNTIME_DIR': '/run/user/1000', 'GDK_BACKEND': 'x11', 'DISPLAY': ':0', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'Unity', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/gdm/Xauthority', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'VSCODE_GIT_IPC_HANDLE': '/run/user/1000/vscode-git-ed4574fb2c.sock', 'TERM_PROGRAM': 'vscode', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'AMENT_PREFIX_PATH': '/opt/ros/jazzy', 'ORIGINAL_XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'SHELL': '/bin/bash', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'GPG_AGENT_INFO': '/run/user/1000/gnupg/S.gpg-agent:0:1', 'GJS_DEBUG_OUTPUT': 'stderr', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'VSCODE_GIT_ASKPASS_EXTRA_ARGS': '', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/aprig/Proyectos_Máster/robotica-de-servicios-master/practica1/ros2_ws/build/py_pubsub_example', 'LC_ALL': 'en_US.UTF-8', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'PYENV_ROOT': '/home/aprig/.pyenv', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/aprig/Proyectos_Máster/robotica-de-servicios-master/practica1/ros2_ws/build/py_pubsub_example/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/aprig/Proyectos_Máster/robotica-de-servicios-master/practica1/ros2_ws/install/py_pubsub_example/lib/python3.12/site-packages:/home/aprig/Proyectos_Máster/robotica-de-servicios-master/practica1/ros2_ws/install/py_pubsub_example/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'MEMORY_PRESSURE_WRITE': 'c29tZSAyMDAwMDAgMjAwMDAwMAA=', 'CMAKE_PREFIX_PATH': '/home/aprig/Proyectos_Máster/robotica-de-servicios-master/practica1/ros2_ws/install/cpp_pubsub_example:/home/aprig/Proyectos_Máster/robotica-de-servicios-master/practica1/ros2_ws/install/py_pubsub_example:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor'}, 'shell': False}
+[8.050224] (-) TimerEvent: {}
+[8.150473] (-) TimerEvent: {}
+[8.234435] (py_pubsub_example) StdoutLine: {'line': b'running egg_info\n'}
+[8.234724] (py_pubsub_example) StdoutLine: {'line': b'creating ../../build/py_pubsub_example/py_pubsub_example.egg-info\n'}
+[8.250577] (-) TimerEvent: {}
+[8.254342] (py_pubsub_example) StdoutLine: {'line': b'writing ../../build/py_pubsub_example/py_pubsub_example.egg-info/PKG-INFO\n'}
+[8.254599] (py_pubsub_example) StdoutLine: {'line': b'writing dependency_links to ../../build/py_pubsub_example/py_pubsub_example.egg-info/dependency_links.txt\n'}
+[8.254812] (py_pubsub_example) StdoutLine: {'line': b'writing entry points to ../../build/py_pubsub_example/py_pubsub_example.egg-info/entry_points.txt\n'}
+[8.255004] (py_pubsub_example) StdoutLine: {'line': b'writing requirements to ../../build/py_pubsub_example/py_pubsub_example.egg-info/requires.txt\n'}
+[8.255121] (py_pubsub_example) StdoutLine: {'line': b'writing top-level names to ../../build/py_pubsub_example/py_pubsub_example.egg-info/top_level.txt\n'}
+[8.255295] (py_pubsub_example) StdoutLine: {'line': b"writing manifest file '../../build/py_pubsub_example/py_pubsub_example.egg-info/SOURCES.txt'\n"}
+[8.302574] (py_pubsub_example) StdoutLine: {'line': b"reading manifest file '../../build/py_pubsub_example/py_pubsub_example.egg-info/SOURCES.txt'\n"}
+[8.303376] (py_pubsub_example) StdoutLine: {'line': b"writing manifest file '../../build/py_pubsub_example/py_pubsub_example.egg-info/SOURCES.txt'\n"}
+[8.303634] (py_pubsub_example) StdoutLine: {'line': b'running build\n'}
+[8.303825] (py_pubsub_example) StdoutLine: {'line': b'running build_py\n'}
+[8.304010] (py_pubsub_example) StdoutLine: {'line': b'creating /home/aprig/Proyectos_M\xc3\xa1ster/robotica-de-servicios-master/practica1/ros2_ws/build/py_pubsub_example/build\n'}
+[8.304112] (py_pubsub_example) StdoutLine: {'line': b'creating /home/aprig/Proyectos_M\xc3\xa1ster/robotica-de-servicios-master/practica1/ros2_ws/build/py_pubsub_example/build/lib\n'}
+[8.304199] (py_pubsub_example) StdoutLine: {'line': b'creating /home/aprig/Proyectos_M\xc3\xa1ster/robotica-de-servicios-master/practica1/ros2_ws/build/py_pubsub_example/build/lib/py_pubsub_example\n'}
+[8.304299] (py_pubsub_example) StdoutLine: {'line': b'copying py_pubsub_example/listener.py -> /home/aprig/Proyectos_M\xc3\xa1ster/robotica-de-servicios-master/practica1/ros2_ws/build/py_pubsub_example/build/lib/py_pubsub_example\n'}
+[8.304404] (py_pubsub_example) StdoutLine: {'line': b'copying py_pubsub_example/__init__.py -> /home/aprig/Proyectos_M\xc3\xa1ster/robotica-de-servicios-master/practica1/ros2_ws/build/py_pubsub_example/build/lib/py_pubsub_example\n'}
+[8.304511] (py_pubsub_example) StdoutLine: {'line': b'copying py_pubsub_example/talker.py -> /home/aprig/Proyectos_M\xc3\xa1ster/robotica-de-servicios-master/practica1/ros2_ws/build/py_pubsub_example/build/lib/py_pubsub_example\n'}
+[8.304784] (py_pubsub_example) StdoutLine: {'line': b'running install\n'}
+[8.311478] (py_pubsub_example) StdoutLine: {'line': b'running install_lib\n'}
+[8.331950] (py_pubsub_example) StdoutLine: {'line': b'copying /home/aprig/Proyectos_M\xc3\xa1ster/robotica-de-servicios-master/practica1/ros2_ws/build/py_pubsub_example/build/lib/py_pubsub_example/listener.py -> /home/aprig/Proyectos_M\xc3\xa1ster/robotica-de-servicios-master/practica1/ros2_ws/install/py_pubsub_example/lib/python3.12/site-packages/py_pubsub_example\n'}
+[8.332169] (py_pubsub_example) StdoutLine: {'line': b'copying /home/aprig/Proyectos_M\xc3\xa1ster/robotica-de-servicios-master/practica1/ros2_ws/build/py_pubsub_example/build/lib/py_pubsub_example/__init__.py -> /home/aprig/Proyectos_M\xc3\xa1ster/robotica-de-servicios-master/practica1/ros2_ws/install/py_pubsub_example/lib/python3.12/site-packages/py_pubsub_example\n'}
+[8.332385] (py_pubsub_example) StdoutLine: {'line': b'copying /home/aprig/Proyectos_M\xc3\xa1ster/robotica-de-servicios-master/practica1/ros2_ws/build/py_pubsub_example/build/lib/py_pubsub_example/talker.py -> /home/aprig/Proyectos_M\xc3\xa1ster/robotica-de-servicios-master/practica1/ros2_ws/install/py_pubsub_example/lib/python3.12/site-packages/py_pubsub_example\n'}
+[8.332847] (py_pubsub_example) StdoutLine: {'line': b'byte-compiling /home/aprig/Proyectos_M\xc3\xa1ster/robotica-de-servicios-master/practica1/ros2_ws/install/py_pubsub_example/lib/python3.12/site-packages/py_pubsub_example/listener.py to listener.cpython-312.pyc\n'}
+[8.333320] (py_pubsub_example) StdoutLine: {'line': b'byte-compiling /home/aprig/Proyectos_M\xc3\xa1ster/robotica-de-servicios-master/practica1/ros2_ws/install/py_pubsub_example/lib/python3.12/site-packages/py_pubsub_example/__init__.py to __init__.cpython-312.pyc\n'}
+[8.333590] (py_pubsub_example) StdoutLine: {'line': b'byte-compiling /home/aprig/Proyectos_M\xc3\xa1ster/robotica-de-servicios-master/practica1/ros2_ws/install/py_pubsub_example/lib/python3.12/site-packages/py_pubsub_example/talker.py to talker.cpython-312.pyc\n'}
+[8.334064] (py_pubsub_example) StdoutLine: {'line': b'running install_data\n'}
+[8.334272] (py_pubsub_example) StdoutLine: {'line': b'copying resource/py_pubsub_example -> /home/aprig/Proyectos_M\xc3\xa1ster/robotica-de-servicios-master/practica1/ros2_ws/install/py_pubsub_example/share/ament_index/resource_index/packages\n'}
+[8.334447] (py_pubsub_example) StdoutLine: {'line': b'copying package.xml -> /home/aprig/Proyectos_M\xc3\xa1ster/robotica-de-servicios-master/practica1/ros2_ws/install/py_pubsub_example/share/py_pubsub_example\n'}
+[8.334603] (py_pubsub_example) StdoutLine: {'line': b'running install_egg_info\n'}
+[8.350646] (-) TimerEvent: {}
+[8.358071] (py_pubsub_example) StdoutLine: {'line': b"removing '/home/aprig/Proyectos_M\xc3\xa1ster/robotica-de-servicios-master/practica1/ros2_ws/install/py_pubsub_example/lib/python3.12/site-packages/py_pubsub_example-0.0.0-py3.12.egg-info' (and everything under it)\n"}
+[8.358418] (py_pubsub_example) StdoutLine: {'line': b'Copying ../../build/py_pubsub_example/py_pubsub_example.egg-info to /home/aprig/Proyectos_M\xc3\xa1ster/robotica-de-servicios-master/practica1/ros2_ws/install/py_pubsub_example/lib/python3.12/site-packages/py_pubsub_example-0.0.0-py3.12.egg-info\n'}
+[8.359583] (py_pubsub_example) StdoutLine: {'line': b'running install_scripts\n'}
+[8.450771] (-) TimerEvent: {}
+[8.504315] (py_pubsub_example) StdoutLine: {'line': b'Installing listener script to /home/aprig/Proyectos_M\xc3\xa1ster/robotica-de-servicios-master/practica1/ros2_ws/install/py_pubsub_example/lib/py_pubsub_example\n'}
+[8.504582] (py_pubsub_example) StdoutLine: {'line': b'Installing talker script to /home/aprig/Proyectos_M\xc3\xa1ster/robotica-de-servicios-master/practica1/ros2_ws/install/py_pubsub_example/lib/py_pubsub_example\n'}
+[8.504850] (py_pubsub_example) StdoutLine: {'line': b"writing list of installed files to '/home/aprig/Proyectos_M\xc3\xa1ster/robotica-de-servicios-master/practica1/ros2_ws/build/py_pubsub_example/install.log'\n"}
+[8.530100] (py_pubsub_example) CommandEnded: {'returncode': 0}
+[8.540106] (py_pubsub_example) JobEnded: {'identifier': 'py_pubsub_example', 'rc': 0}
+[8.540458] (-) EventReactorShutdown: {}

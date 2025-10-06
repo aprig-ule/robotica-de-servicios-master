@@ -67,7 +67,7 @@ if(CMAKE_INSTALL_COMPONENT STREQUAL "Unspecified" OR NOT CMAKE_INSTALL_COMPONENT
 endif()
 
 if(CMAKE_INSTALL_COMPONENT STREQUAL "Unspecified" OR NOT CMAKE_INSTALL_COMPONENT)
-  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/lib/python3.10/site-packages" TYPE DIRECTORY FILES "/home/aprig/Proyectos_Máster/robotica-de-servicios-master/practica1/ros2_ws/src/py_pubsub_example/py_pubsub_example")
+  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/lib/python./site-packages" TYPE DIRECTORY FILES "/home/aprig/Proyectos_Máster/robotica-de-servicios-master/practica1/ros2_ws/src/py_pubsub_example/py_pubsub_example")
 endif()
 
 if(CMAKE_INSTALL_COMPONENT STREQUAL "Unspecified" OR NOT CMAKE_INSTALL_COMPONENT)

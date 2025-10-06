@@ -7,9 +7,9 @@
 /home/aprig/Proyectos_Máster/robotica-de-servicios-master/practica1/ros2_ws/install/py_pubsub_example/lib/python3.12/site-packages/py_pubsub_example/subscriber_member_function.py
 /home/aprig/Proyectos_Máster/robotica-de-servicios-master/practica1/ros2_ws/install/py_pubsub_example/lib/python3.12/site-packages/py_pubsub_example/__init__.py
 /home/aprig/Proyectos_Máster/robotica-de-servicios-master/practica1/ros2_ws/install/py_pubsub_example/lib/python3.12/site-packages/py_pubsub_example/publisher_member_function.py
-/home/aprig/Proyectos_Máster/robotica-de-servicios-master/practica1/ros2_ws/install/py_pubsub_example/lib/python3.10/site-packages/py_pubsub_example/subscriber_member_function.py
-/home/aprig/Proyectos_Máster/robotica-de-servicios-master/practica1/ros2_ws/install/py_pubsub_example/lib/python3.10/site-packages/py_pubsub_example/__init__.py
-/home/aprig/Proyectos_Máster/robotica-de-servicios-master/practica1/ros2_ws/install/py_pubsub_example/lib/python3.10/site-packages/py_pubsub_example/publisher_member_function.py
+/home/aprig/Proyectos_Máster/robotica-de-servicios-master/practica1/ros2_ws/install/py_pubsub_example/lib/python./site-packages/py_pubsub_example/subscriber_member_function.py
+/home/aprig/Proyectos_Máster/robotica-de-servicios-master/practica1/ros2_ws/install/py_pubsub_example/lib/python./site-packages/py_pubsub_example/__init__.py
+/home/aprig/Proyectos_Máster/robotica-de-servicios-master/practica1/ros2_ws/install/py_pubsub_example/lib/python./site-packages/py_pubsub_example/publisher_member_function.py
 /home/aprig/Proyectos_Máster/robotica-de-servicios-master/practica1/ros2_ws/install/py_pubsub_example/share/ament_index/resource_index/package_run_dependencies/py_pubsub_example
 /home/aprig/Proyectos_Máster/robotica-de-servicios-master/practica1/ros2_ws/install/py_pubsub_example/share/ament_index/resource_index/parent_prefix_path/py_pubsub_example
 /home/aprig/Proyectos_Máster/robotica-de-servicios-master/practica1/ros2_ws/install/py_pubsub_example/share/py_pubsub_example/environment/ament_prefix_path.sh

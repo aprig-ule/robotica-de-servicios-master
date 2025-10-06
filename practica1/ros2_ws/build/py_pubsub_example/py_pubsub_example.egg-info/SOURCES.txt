@@ -1,0 +1,17 @@
+package.xml
+setup.cfg
+setup.py
+../../build/py_pubsub_example/py_pubsub_example.egg-info/PKG-INFO
+../../build/py_pubsub_example/py_pubsub_example.egg-info/SOURCES.txt
+../../build/py_pubsub_example/py_pubsub_example.egg-info/dependency_links.txt
+../../build/py_pubsub_example/py_pubsub_example.egg-info/entry_points.txt
+../../build/py_pubsub_example/py_pubsub_example.egg-info/requires.txt
+../../build/py_pubsub_example/py_pubsub_example.egg-info/top_level.txt
+../../build/py_pubsub_example/py_pubsub_example.egg-info/zip-safe
+py_pubsub_example/__init__.py
+py_pubsub_example/listener.py
+py_pubsub_example/talker.py
+resource/py_pubsub_example
+test/test_copyright.py
+test/test_flake8.py
+test/test_pep257.py
